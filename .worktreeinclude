@@ -1,0 +1,4 @@
+# Gitignored files copied into every new Conductor workspace.
+# Note: this file replaces Conductor's default `.env*` pattern, so list it explicitly.
+.env*
+.claude/settings.json
