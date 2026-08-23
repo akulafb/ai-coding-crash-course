@@ -104,17 +104,18 @@ logged.
 The tool prints the correct command for you, so you do not have to copy anything
 from this table. It is here so you can see what is supported before you start.
 
-| Agent          | Works | What you need                                 |
-| -------------- | ----- | --------------------------------------------- |
-| Claude Code    | Yes   | One command. Works with a subscription login. |
-| Codex          | Yes   | One flag. A subscription or an API key works. |
-| GitHub Copilot | Yes   | Your normal subscription login.               |
-| OpenCode       | Yes   | One command, or a config file.                |
-| Pi             | Yes   | A config file. Pi has no base URL variable.   |
-| OMP            | Yes   | A YAML config file. Point it at any backend.  |
-| Gemini CLI     | Yes   | One command. The free Google login works.     |
-| Cursor CLI     | No    | Nothing can make it work. See below.          |
-| Amp            | No    | Nothing can make it work. See below.          |
+| Agent             | Works | What you need                                 |
+| ----------------- | ----- | --------------------------------------------- |
+| Claude Code       | Yes   | One command. Works with a subscription login. |
+| Codex             | Yes   | One flag. A subscription or an API key works. |
+| GitHub Copilot    | Yes   | Your normal subscription login.               |
+| OpenCode          | Yes   | One command, or a config file.                |
+| Pi                | Yes   | A config file. Pi has no base URL variable.   |
+| OMP               | Yes   | A YAML config file. Point it at any backend.  |
+| Gemini CLI        | Yes   | One command. The free Google login works.     |
+| Antigravity (AGY) | Yes   | One command. Google login or Gemini API key.  |
+| Cursor CLI        | No    | Nothing can make it work. See below.          |
+| Amp               | No    | Nothing can make it work. See below.          |
 
 Any other provider — a local model server, or a smaller hosted one — works
 through **Custom base URL**, above, on any agent in this table except Cursor
