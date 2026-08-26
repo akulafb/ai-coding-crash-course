@@ -83,7 +83,6 @@ describe("listAgents", () => {
       "pi",
       "omp",
       "gemini",
-      "antigravity",
       "cursor",
       "amp",
     ]);
