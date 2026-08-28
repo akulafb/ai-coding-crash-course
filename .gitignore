@@ -28,3 +28,7 @@
 # request-logger remembers which agent you chose
 /request-logger/.agent-choice.json
 
+# Agent skill deployments (symlinks into local skills-manager library)
+  .agents/skills/
+  .claude/skills/
+  .omp/skills/
